@@ -1,0 +1,49 @@
+<svg viewBox="0 0 600 850" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .yoga-serif { font-family: 'Georgia', 'Times New Roman', serif; }
+      .yoga-sans { font-family: 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="850" fill="#F4EFE6"/>
+
+  <!-- Soft arc backdrop -->
+  <circle cx="300" cy="260" r="180" fill="#E3DCC9"/>
+
+  <!-- Minimal sun/circle line art -->
+  <circle cx="300" cy="260" r="70" fill="none" stroke="#A98D5C" stroke-width="2"/>
+  <line x1="300" y1="150" x2="300" y2="175" stroke="#A98D5C" stroke-width="2"/>
+  <line x1="300" y1="345" x2="300" y2="370" stroke="#A98D5C" stroke-width="2"/>
+  <line x1="190" y1="260" x2="215" y2="260" stroke="#A98D5C" stroke-width="2"/>
+  <line x1="385" y1="260" x2="410" y2="260" stroke="#A98D5C" stroke-width="2"/>
+
+  <!-- Simple seated figure silhouette (minimal geometric) -->
+  <g fill="#5C5240">
+    <circle cx="300" cy="220" r="16"/>
+    <path d="M 300 236 C 260 236 235 265 235 295 L 235 305 C 235 305 265 285 300 285 C 335 285 365 305 365 305 L 365 295 C 365 265 340 236 300 236 Z"/>
+  </g>
+
+  <!-- Top label -->
+  <text x="300" y="420" text-anchor="middle" class="yoga-sans" font-size="14" fill="#A98D5C" letter-spacing="8">A WEEKEND RETREAT</text>
+
+  <!-- Title -->
+  <text x="300" y="480" text-anchor="middle" class="yoga-serif" font-size="48" fill="#3C3626" letter-spacing="1">Sunrise &amp; Stillness</text>
+
+  <!-- Divider -->
+  <line x1="230" y1="510" x2="370" y2="510" stroke="#A98D5C" stroke-width="1"/>
+
+  <!-- Description -->
+  <text x="300" y="555" text-anchor="middle" class="yoga-sans" font-size="15" fill="#6B624E">Three days of yoga, meditation, and quiet</text>
+  <text x="300" y="578" text-anchor="middle" class="yoga-sans" font-size="15" fill="#6B624E">mornings by the lake.</text>
+
+  <!-- Details -->
+  <text x="300" y="650" text-anchor="middle" class="yoga-serif" font-size="20" fill="#3C3626">September 5 – 7</text>
+  <text x="300" y="680" text-anchor="middle" class="yoga-sans" font-size="14" fill="#6B624E" letter-spacing="1">Willow Lake Retreat Center</text>
+
+  <!-- Bottom booking info -->
+  <line x1="230" y1="730" x2="370" y2="730" stroke="#A98D5C" stroke-width="1"/>
+  <text x="300" y="765" text-anchor="middle" class="yoga-sans" font-size="13" fill="#A98D5C" letter-spacing="3">RESERVE YOUR SPOT</text>
+  <text x="300" y="790" text-anchor="middle" class="yoga-sans" font-size="14" fill="#3C3626">sunriseandstillness.com</text>
+</svg>

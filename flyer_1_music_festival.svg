@@ -1,0 +1,50 @@
+<svg viewBox="0 0 600 850" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .fest-font { font-family: 'Arial Black', Impact, sans-serif; }
+      .fest-sans { font-family: 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A0B2E"/>
+      <stop offset="50%" stop-color="#3D1560"/>
+      <stop offset="100%" stop-color="#7A1E6E"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B4A"/>
+      <stop offset="100%" stop-color="#FFC94A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="850" fill="url(#bgGrad)"/>
+
+  <!-- Sun/circle motif -->
+  <circle cx="300" cy="330" r="140" fill="url(#sunGrad)" opacity="0.9"/>
+
+  <!-- Mountain silhouettes -->
+  <path d="M -20 480 L 120 360 L 220 440 L 340 320 L 460 430 L 620 350 L 620 850 L -20 850 Z" fill="#160821"/>
+  <path d="M -20 550 L 100 460 L 260 540 L 400 450 L 620 530 L 620 850 L -20 850 Z" fill="#0D0413"/>
+
+  <!-- Crowd silhouette dots -->
+  <g fill="#0D0413">
+    <circle cx="80" cy="620" r="5"/><circle cx="110" cy="630" r="5"/><circle cx="140" cy="618" r="5"/>
+    <circle cx="180" cy="625" r="5"/><circle cx="220" cy="615" r="5"/><circle cx="260" cy="628" r="5"/>
+    <circle cx="300" cy="618" r="5"/><circle cx="340" cy="626" r="5"/><circle cx="380" cy="616" r="5"/>
+    <circle cx="420" cy="624" r="5"/><circle cx="460" cy="618" r="5"/><circle cx="500" cy="628" r="5"/>
+  </g>
+
+  <!-- Top small label -->
+  <text x="300" y="90" text-anchor="middle" class="fest-sans" font-size="16" fill="#FFC94A" letter-spacing="8">AUGUST 14 — 16</text>
+
+  <!-- Main title -->
+  <text x="300" y="200" text-anchor="middle" class="fest-font" font-size="72" fill="#FFFFFF" letter-spacing="2">SOLSTICE</text>
+  <text x="300" y="255" text-anchor="middle" class="fest-font" font-size="40" fill="#FFC94A" letter-spacing="10">FESTIVAL</text>
+
+  <!-- Bottom info bar -->
+  <rect x="0" y="720" width="600" height="130" fill="#0D0413"/>
+  <text x="300" y="765" text-anchor="middle" class="fest-sans" font-size="20" fill="#FFFFFF" font-weight="bold" letter-spacing="1">RIVERSIDE PARK  •  GATES OPEN 2PM</text>
+  <text x="300" y="800" text-anchor="middle" class="fest-sans" font-size="15" fill="#B79ACF" letter-spacing="3">TICKETS AT SOLSTICEFEST.COM</text>
+
+  <!-- Decorative line -->
+  <line x1="150" y1="680" x2="450" y2="680" stroke="#FFC94A" stroke-width="2"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg viewBox="0 0 600 850" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sale-font { font-family: 'Arial Black', Impact, sans-serif; }
+      .sale-sans { font-family: 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="850" fill="#FFE14D"/>
+
+  <!-- Diagonal accent band -->
+  <polygon points="0,0 600,0 600,180 0,260" fill="#1A1A1A"/>
+  <polygon points="0,600 600,520 600,850 0,850" fill="#FF3B3B"/>
+
+  <!-- Top brand label -->
+  <text x="300" y="70" text-anchor="middle" class="sale-sans" font-size="18" fill="#FFE14D" letter-spacing="6">URBAN THREADS</text>
+  <text x="300" y="100" text-anchor="middle" class="sale-sans" font-size="12" fill="#B8B8B8" letter-spacing="4">SEASONAL CLEARANCE</text>
+
+  <!-- Big sale number -->
+  <text x="300" y="400" text-anchor="middle" class="sale-font" font-size="150" fill="#1A1A1A" letter-spacing="-2">50%</text>
+  <text x="300" y="470" text-anchor="middle" class="sale-font" font-size="52" fill="#FF3B3B" letter-spacing="6">OFF</text>
+
+  <!-- Sub text -->
+  <text x="300" y="530" text-anchor="middle" class="sale-sans" font-size="18" fill="#1A1A1A" font-weight="bold">STOREWIDE  •  ALL CATEGORIES</text>
+
+  <!-- Burst shapes for energy -->
+  <g fill="#1A1A1A">
+    <circle cx="90" cy="330" r="6"/>
+    <circle cx="120" cy="290" r="4"/>
+    <circle cx="510" cy="330" r="6"/>
+    <circle cx="480" cy="290" r="4"/>
+    <circle cx="70" cy="420" r="5"/>
+    <circle cx="530" cy="420" r="5"/>
+  </g>
+
+  <!-- Bottom info on red band -->
+  <text x="300" y="680" text-anchor="middle" class="sale-sans" font-size="22" fill="#FFFFFF" font-weight="bold">THIS WEEKEND ONLY</text>
+  <text x="300" y="715" text-anchor="middle" class="sale-sans" font-size="16" fill="#FFE14D" letter-spacing="2">JULY 18 — JULY 20</text>
+  <text x="300" y="770" text-anchor="middle" class="sale-sans" font-size="14" fill="#FFFFFF">123 Market Street  •  Open 10AM – 9PM</text>
+  <text x="300" y="800" text-anchor="middle" class="sale-sans" font-size="14" fill="#FFFFFF" letter-spacing="2">@URBANTHREADS</text>
+</svg>
